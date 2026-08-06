@@ -56,8 +56,8 @@ Cliente → Login → Passport → JWT → Cookie → Middleware → Ruta proteg
 ### 1. Clonar repositorio
 
 ```bash
-git clone <url-del-repo>
-cd <nombre-del-proyecto>
+git clone https://github.com/eduhartkopf/authentication-api.git
+cd <authentication-api>
 ```
 
 ### 2. Instalar dependencias
